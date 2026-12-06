@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 141,
-  "recommendation_count": 423,
+  "article_count": 142,
+  "recommendation_count": 426,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -2612,29 +2612,29 @@
           ]
         },
         {
-          "title": "前世催眠回溯揭秘：潜意识、集体意识与宇宙意识探索指南",
-          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-collective-consciousness-astral-projection.html",
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
-          "score": 31,
-          "rank_score": 54.5,
+          "score": 33,
+          "rank_score": 58.5,
           "structural_score": 5,
-          "semantic_score": 26,
-          "reason": "都涉及「冥想」主题",
+          "semantic_score": 28,
+          "reason": "共同关注「催眠回溯」",
           "matched_by": [
             {
               "type": "tag",
               "score": 12,
-              "label": "冥想"
+              "label": "能量场"
             },
             {
-              "type": "related_tag",
+              "type": "keyword",
               "score": 8,
               "label": "催眠回溯"
             },
             {
-              "type": "text",
-              "score": 6,
-              "label": "催眠回溯"
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
             },
             {
               "type": "identity",
@@ -3775,15 +3775,20 @@
           ]
         },
         {
-          "title": "战争创伤与灵魂转世：越战案例揭示潜意识疗愈与地球进化课题",
-          "url": "/all-articles/dolores-cannon-hypnosis/war-trauma-soul-reincarnation-subconscious-healing-starseed-case-study.html",
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
-          "score": 38,
-          "rank_score": 61,
+          "score": 41,
+          "rank_score": 67,
           "structural_score": 10,
-          "semantic_score": 28,
+          "semantic_score": 31,
           "reason": "共同关注「灵魂转世」",
           "matched_by": [
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "频率"
+            },
             {
               "type": "keyword",
               "score": 8,
@@ -3792,17 +3797,7 @@
             {
               "type": "related_tag",
               "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "tag",
-              "score": 6,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "text",
-              "score": 6,
-              "label": "催眠回溯"
+              "label": "灵魂转世"
             },
             {
               "type": "identity",
@@ -3813,6 +3808,11 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "频率"
             }
           ]
         }
@@ -5757,45 +5757,45 @@
           ]
         },
         {
-          "title": "地球灵魂进化全景：转世系统、无条件之爱与人类意识跃迁的阶段解析",
-          "url": "/all-articles/books/between-death-life/41-soul-evolution-earth-cycle-reincarnation-consciousness-unconditional-love-stage.html",
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
-          "score": 51,
-          "rank_score": 55.5,
-          "structural_score": 31,
-          "semantic_score": 20,
-          "reason": "都涉及「集体意识」主题",
+          "score": 38,
+          "rank_score": 61,
+          "structural_score": 10,
+          "semantic_score": 28,
+          "reason": "共同关注「集体意识」",
           "matched_by": [
-            {
-              "type": "category",
-              "score": 16,
-              "label": "《生死之间》"
-            },
             {
               "type": "tag",
               "score": 12,
               "label": "集体意识"
             },
             {
-              "type": "identity",
-              "score": 10,
-              "label": "《生死之间》"
+              "type": "keyword",
+              "score": 8,
+              "label": "集体意识"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "催眠回溯"
+              "label": "灵魂转世"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
             },
             {
               "type": "parent",
               "score": 5,
-              "label": "好书解读"
+              "label": "朵洛莉丝·侃南 / 催眠报告"
             }
           ]
         },
         {
-          "title": "星光议会与指导灵系统：未来预测、事件干预与灵魂过渡机制解析",
-          "url": "/all-articles/books/between-death-life/37-astral-council-guides-future-events-soul-transition-near-death-experience.html",
+          "title": "地球灵魂进化全景：转世系统、无条件之爱与人类意识跃迁的阶段解析",
+          "url": "/all-articles/books/between-death-life/41-soul-evolution-earth-cycle-reincarnation-consciousness-unconditional-love-stage.html",
           "source": "auto",
           "score": 51,
           "rank_score": 55.5,
@@ -11981,6 +11981,53 @@
           ]
         },
         {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 73,
+          "rank_score": 101,
+          "structural_score": 30,
+          "semantic_score": 43,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "tag",
+              "score": 18,
+              "label": "频率"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "频率"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
           "title": "地狱是心智创造的吗？灵魂能量、负面振动与濒死经验的深层解析",
           "url": "/all-articles/books/between-death-life/22-is-hell-created-by-mind-negative-energy-afterlife-near-death-experience-explained.html",
           "source": "auto",
@@ -12019,53 +12066,6 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
-            }
-          ]
-        },
-        {
-          "title": "地球灵魂进化全景：转世系统、无条件之爱与人类意识跃迁的阶段解析",
-          "url": "/all-articles/books/between-death-life/41-soul-evolution-earth-cycle-reincarnation-consciousness-unconditional-love-stage.html",
-          "source": "auto",
-          "score": 63,
-          "rank_score": 87,
-          "structural_score": 26,
-          "semantic_score": 37,
-          "reason": "共同关注「灵性成长」",
-          "matched_by": [
-            {
-              "type": "tag",
-              "score": 18,
-              "label": "集体意识"
-            },
-            {
-              "type": "category",
-              "score": 16,
-              "label": "新地球 / 人类扬升"
-            },
-            {
-              "type": "keyword",
-              "score": 8,
-              "label": "灵性成长"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "identity",
-              "score": 5,
-              "label": "朵洛莉丝·侃南"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "朵洛莉丝·侃南 / 催眠报告"
-            },
-            {
-              "type": "text",
-              "score": 3,
-              "label": "灵性成长"
             }
           ]
         }
@@ -12793,6 +12793,162 @@
       "needs_manual_review": false
     },
     {
+      "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+      "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "前世催眠回溯揭秘：潜意识、集体意识与宇宙意识探索指南",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-collective-consciousness-astral-projection.html",
+          "source": "auto",
+          "score": 75,
+          "rank_score": 111,
+          "structural_score": 26,
+          "semantic_score": 49,
+          "reason": "共同关注「集体意识」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 27,
+              "label": "出体体验"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "灵魂旅程 / 生死轮回"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "集体意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "text",
+              "score": 6,
+              "label": "集体意识"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "觉醒与地球未来：提升振动频率与灵性成长指南",
+          "url": "/all-articles/dolores-cannon-hypnosis/new-earth-ascension/awakening-human-consciousness-vibration-future.html",
+          "source": "auto",
+          "score": 73,
+          "rank_score": 101,
+          "structural_score": 30,
+          "semantic_score": 43,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "tag",
+              "score": 18,
+              "label": "集体意识"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "频率"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "战争创伤与灵魂转世：越战案例揭示潜意识疗愈与地球进化课题",
+          "url": "/all-articles/dolores-cannon-hypnosis/war-trauma-soul-reincarnation-subconscious-healing-starseed-case-study.html",
+          "source": "auto",
+          "score": 80,
+          "rank_score": 91,
+          "structural_score": 46,
+          "semantic_score": 34,
+          "reason": "共同关注「灵魂转世」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "灵魂旅程 / 生死轮回"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "text",
+              "score": 6,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
       "title": "为什么性别会成为身份认同的核心？朵洛莉丝·侃南谈身体认同、能量与真正的自我",
       "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/gender-energy-soul-identity.html",
       "manual_declared": 0,
@@ -13275,15 +13431,20 @@
           ]
         },
         {
-          "title": "前世催眠回溯揭秘：潜意识、业力与今生健康的深度案例分析",
-          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-karma-health-cases.html",
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
-          "score": 71,
-          "rank_score": 103,
+          "score": 75,
+          "rank_score": 111,
           "structural_score": 26,
-          "semantic_score": 45,
-          "reason": "共同关注「前世催眠」",
+          "semantic_score": 49,
+          "reason": "共同关注「集体意识」",
           "matched_by": [
+            {
+              "type": "tag",
+              "score": 27,
+              "label": "出体体验"
+            },
             {
               "type": "category",
               "score": 16,
@@ -13291,23 +13452,18 @@
             },
             {
               "type": "keyword",
-              "score": 16,
-              "label": "前世催眠"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "潜意识"
-            },
-            {
-              "type": "text",
-              "score": 9,
-              "label": "催眠回溯"
+              "score": 8,
+              "label": "集体意识"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "催眠回溯"
+              "label": "灵魂转世"
+            },
+            {
+              "type": "text",
+              "score": 6,
+              "label": "集体意识"
             },
             {
               "type": "identity",
@@ -17792,6 +17948,38 @@
           ]
         },
         {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 28,
+          "rank_score": 56,
+          "structural_score": 0,
+          "semantic_score": 28,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "能量场"
+            },
+            {
+              "type": "tag",
+              "score": 6,
+              "label": "频率"
+            },
+            {
+              "type": "text",
+              "score": 6,
+              "label": "频率"
+            }
+          ]
+        },
+        {
           "title": "觉醒与地球未来：提升振动频率与灵性成长指南",
           "url": "/all-articles/dolores-cannon-hypnosis/new-earth-ascension/awakening-human-consciousness-vibration-future.html",
           "source": "auto",
@@ -17820,28 +18008,6 @@
               "type": "text",
               "score": 6,
               "label": "频率"
-            }
-          ]
-        },
-        {
-          "title": "直觉桥：你的内在导航系统 │ 激活直觉感知：疗愈情绪的第一步",
-          "url": "/all-articles/healing-empowerment/intuitive-perception-soul-matrix-emotional-healing-dna-repair.html",
-          "source": "auto",
-          "score": 26,
-          "rank_score": 52,
-          "structural_score": 0,
-          "semantic_score": 26,
-          "reason": "都涉及「心理学」主题",
-          "matched_by": [
-            {
-              "type": "tag",
-              "score": 18,
-              "label": "心理学"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "情绪疗愈"
             }
           ]
         }
