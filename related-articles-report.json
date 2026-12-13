@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 142,
-  "recommendation_count": 426,
+  "article_count": 143,
+  "recommendation_count": 429,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -11915,6 +11915,142 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
+      "title": "能量协助者是什么？宇宙能量如何提供帮助？朵洛莉丝·侃南与能量协助者的一场对话",
+      "url": "/all-articles/dolores-cannon-hypnosis/multiverse/what-are-energy-assistants-how-cosmic-energy-helps.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "前世催眠回溯揭秘：潜意识、集体意识与宇宙意识探索指南",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-collective-consciousness-astral-projection.html",
+          "source": "auto",
+          "score": 58,
+          "rank_score": 96.5,
+          "structural_score": 13,
+          "semantic_score": 45,
+          "reason": "共同关注「集体意识」",
+          "matched_by": [
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "集体意识"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "意识扩展"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            }
+          ]
+        },
+        {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 66,
+          "rank_score": 82.5,
+          "structural_score": 33,
+          "semantic_score": 33,
+          "reason": "共同关注「催眠回溯」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "tag",
+              "score": 6,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "回旋宇宙"
+            }
+          ]
+        },
+        {
+          "title": "为什么性别会成为身份认同的核心？朵洛莉丝·侃南谈身体认同、能量与真正的自我",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/gender-energy-soul-identity.html",
+          "source": "auto",
+          "score": 53,
+          "rank_score": 68.5,
+          "structural_score": 25,
+          "semantic_score": 28,
+          "reason": "共同关注「催眠回溯」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "意识扩展"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
             }
           ]
         }
