@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 143,
-  "recommendation_count": 429,
+  "article_count": 144,
+  "recommendation_count": 432,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -57,15 +57,15 @@
           "title": "UFO可能来自哪里？大角星人谈未来人类、高维生命与感知局限｜《大角星人文摘》第8集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology08-ufo-future-humans-higher-dimensional-beings.html",
           "source": "auto",
-          "score": 81,
-          "rank_score": 135,
+          "score": 80,
+          "rank_score": 133,
           "structural_score": 18,
-          "semantic_score": 63,
+          "semantic_score": 62,
           "reason": "共同关注「外星文明」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 27,
+              "score": 26,
               "label": "UFO"
             },
             {
@@ -99,15 +99,15 @@
           "title": "人类潜能如何被唤醒？大角星人谈行星意识、星际DNA与宇宙触发因素｜《大角星人文摘》第7集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology07-planetary-consciousness-starseed-dna.html",
           "source": "auto",
-          "score": 59,
-          "rank_score": 91,
+          "score": 58,
+          "rank_score": 89,
           "structural_score": 18,
-          "semantic_score": 41,
+          "semantic_score": 40,
           "reason": "共同关注「全息感应」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 19,
+              "score": 18,
               "label": "高维文明"
             },
             {
@@ -477,15 +477,15 @@
           "title": "人类潜能如何被唤醒？大角星人谈行星意识、星际DNA与宇宙触发因素｜《大角星人文摘》第7集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology07-planetary-consciousness-starseed-dna.html",
           "source": "auto",
-          "score": 50,
-          "rank_score": 73,
+          "score": 49,
+          "rank_score": 71,
           "structural_score": 18,
-          "semantic_score": 32,
+          "semantic_score": 31,
           "reason": "共同关注「人类潜能」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 13,
+              "score": 12,
               "label": "高维文明"
             },
             {
@@ -702,15 +702,15 @@
           "title": "大角星人飞船与高维文明：汤姆·肯永讲述他的第二次接触经历｜《大角星人文摘》2",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology02-arcturian-spaceship-higher-dimensional-civilization.html",
           "source": "auto",
-          "score": 59,
-          "rank_score": 91,
+          "score": 58,
+          "rank_score": 89,
           "structural_score": 18,
-          "semantic_score": 41,
+          "semantic_score": 40,
           "reason": "共同关注「全息感应」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 19,
+              "score": 18,
               "label": "高维文明"
             },
             {
@@ -744,15 +744,15 @@
           "title": "UFO可能来自哪里？大角星人谈未来人类、高维生命与感知局限｜《大角星人文摘》第8集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology08-ufo-future-humans-higher-dimensional-beings.html",
           "source": "auto",
-          "score": 56,
-          "rank_score": 85,
+          "score": 55,
+          "rank_score": 83,
           "structural_score": 18,
-          "semantic_score": 38,
+          "semantic_score": 37,
           "reason": "共同关注「ektara」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 19,
+              "score": 18,
               "label": "高维文明"
             },
             {
@@ -828,15 +828,15 @@
           "title": "大角星人飞船与高维文明：汤姆·肯永讲述他的第二次接触经历｜《大角星人文摘》2",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology02-arcturian-spaceship-higher-dimensional-civilization.html",
           "source": "auto",
-          "score": 81,
-          "rank_score": 135,
+          "score": 80,
+          "rank_score": 133,
           "structural_score": 18,
-          "semantic_score": 63,
+          "semantic_score": 62,
           "reason": "共同关注「外星文明」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 27,
+              "score": 26,
               "label": "UFO"
             },
             {
@@ -870,15 +870,15 @@
           "title": "人类潜能如何被唤醒？大角星人谈行星意识、星际DNA与宇宙触发因素｜《大角星人文摘》第7集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology07-planetary-consciousness-starseed-dna.html",
           "source": "auto",
-          "score": 56,
-          "rank_score": 85,
+          "score": 55,
+          "rank_score": 83,
           "structural_score": 18,
-          "semantic_score": 38,
+          "semantic_score": 37,
           "reason": "共同关注「ektara」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 19,
+              "score": 18,
               "label": "高维文明"
             },
             {
@@ -909,44 +909,34 @@
           ]
         },
         {
-          "title": "松果体冥想与外星接触：如何辨别通灵信息与维护意识主权｜《大角星人文摘》第6集",
-          "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology06-pineal-meditation-alien-contact.html",
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
-          "score": 52,
-          "rank_score": 77,
-          "structural_score": 18,
-          "semantic_score": 34,
-          "reason": "共同关注「外星文明」",
+          "score": 31,
+          "rank_score": 62,
+          "structural_score": 0,
+          "semantic_score": 31,
+          "reason": "共同关注「高维生命」",
           "matched_by": [
             {
               "type": "tag",
               "score": 12,
-              "label": "意识扩展"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "大角星人"
-            },
-            {
-              "type": "category",
-              "score": 8,
-              "label": "外星人档案"
+              "label": "高维文明"
             },
             {
               "type": "keyword",
               "score": 8,
-              "label": "外星文明"
+              "label": "高维生命"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "大角星人"
+              "label": "通灵信息"
             },
             {
               "type": "text",
-              "score": 6,
-              "label": "通灵信息"
+              "score": 3,
+              "label": "高维生命"
             }
           ]
         }
@@ -1411,15 +1401,15 @@
           "title": "大角星人飞船与高维文明：汤姆·肯永讲述他的第二次接触经历｜《大角星人文摘》2",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology02-arcturian-spaceship-higher-dimensional-civilization.html",
           "source": "auto",
-          "score": 42,
-          "rank_score": 57,
+          "score": 41,
+          "rank_score": 55,
           "structural_score": 18,
-          "semantic_score": 24,
+          "semantic_score": 23,
           "reason": "都涉及「高维文明」主题",
           "matched_by": [
             {
               "type": "tag",
-              "score": 13,
+              "score": 12,
               "label": "高维文明"
             },
             {
@@ -1937,44 +1927,29 @@
           ]
         },
         {
-          "title": "通灵信息如何辨别？高维沟通的心理风险与安全原则｜《大角星人文摘》第18集",
-          "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology18-channeling-discernment-psychological-safety.html",
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
-          "score": 54,
-          "rank_score": 81,
-          "structural_score": 18,
-          "semantic_score": 36,
-          "reason": "共同关注「意识主权」",
+          "score": 32,
+          "rank_score": 64,
+          "structural_score": 0,
+          "semantic_score": 32,
+          "reason": "都涉及「高维文明」主题",
           "matched_by": [
             {
-              "type": "keyword",
-              "score": 16,
-              "label": "意识主权"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "大角星人"
-            },
-            {
-              "type": "category",
-              "score": 8,
-              "label": "外星人档案"
+              "type": "tag",
+              "score": 18,
+              "label": "高维文明"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "大角星人"
-            },
-            {
-              "type": "tag",
-              "score": 6,
               "label": "通灵信息"
             },
             {
               "type": "text",
               "score": 6,
-              "label": "通灵信息"
+              "label": "集体意识"
             }
           ]
         }
@@ -2073,14 +2048,14 @@
           ]
         },
         {
-          "title": "混沌节点与意识的过渡状态：个人、集体与死亡的灵魂旅程",
-          "url": "/all-articles/courses/consciousness-alchemy/transition-states-consciousness-chaotic-nodes.html",
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
-          "score": 28,
-          "rank_score": 48.5,
-          "structural_score": 5,
-          "semantic_score": 23,
-          "reason": "都涉及「集体意识」主题",
+          "score": 31,
+          "rank_score": 62,
+          "structural_score": 0,
+          "semantic_score": 31,
+          "reason": "共同关注「集体意识」",
           "matched_by": [
             {
               "type": "tag",
@@ -2088,14 +2063,14 @@
               "label": "集体意识"
             },
             {
+              "type": "keyword",
+              "score": 8,
+              "label": "集体意识"
+            },
+            {
               "type": "related_tag",
               "score": 8,
               "label": "通灵信息"
-            },
-            {
-              "type": "identity",
-              "score": 5,
-              "label": "汤姆肯永"
             },
             {
               "type": "text",
@@ -3775,14 +3750,14 @@
           ]
         },
         {
-          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
-          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
           "score": 41,
           "rank_score": 67,
           "structural_score": 10,
           "semantic_score": 31,
-          "reason": "共同关注「灵魂转世」",
+          "reason": "共同关注「灵性演化」",
           "matched_by": [
             {
               "type": "tag",
@@ -3792,12 +3767,12 @@
             {
               "type": "keyword",
               "score": 8,
-              "label": "灵魂转世"
+              "label": "灵性演化"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "灵魂转世"
+              "label": "催眠回溯"
             },
             {
               "type": "identity",
@@ -3812,7 +3787,7 @@
             {
               "type": "text",
               "score": 3,
-              "label": "频率"
+              "label": "灵性演化"
             }
           ]
         }
@@ -5715,6 +5690,53 @@
       "manual_issues": [],
       "recommendations": [
         {
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+          "source": "auto",
+          "score": 60,
+          "rank_score": 81,
+          "structural_score": 26,
+          "semantic_score": 34,
+          "reason": "共同关注「集体意识」",
+          "matched_by": [
+            {
+              "type": "category",
+              "score": 16,
+              "label": "错综复杂的宇宙"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "集体意识"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "集体意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "text",
+              "score": 6,
+              "label": "集体意识"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
           "title": "前世催眠回溯揭秘：潜意识、集体意识与宇宙意识探索指南",
           "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-collective-consciousness-astral-projection.html",
           "source": "auto",
@@ -5790,43 +5812,6 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
-            }
-          ]
-        },
-        {
-          "title": "地球灵魂进化全景：转世系统、无条件之爱与人类意识跃迁的阶段解析",
-          "url": "/all-articles/books/between-death-life/41-soul-evolution-earth-cycle-reincarnation-consciousness-unconditional-love-stage.html",
-          "source": "auto",
-          "score": 51,
-          "rank_score": 55.5,
-          "structural_score": 31,
-          "semantic_score": 20,
-          "reason": "都涉及「集体意识」主题",
-          "matched_by": [
-            {
-              "type": "category",
-              "score": 16,
-              "label": "《生死之间》"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "集体意识"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "《生死之间》"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "好书解读"
             }
           ]
         }
@@ -10992,12 +10977,12 @@
           "rank_score": 74,
           "structural_score": 8,
           "semantic_score": 35,
-          "reason": "都涉及「集体意识」主题",
+          "reason": "都涉及「情绪疗愈」主题",
           "matched_by": [
             {
               "type": "tag",
               "score": 24,
-              "label": "集体意识"
+              "label": "情绪疗愈"
             },
             {
               "type": "category",
@@ -11971,14 +11956,14 @@
           ]
         },
         {
-          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
-          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
-          "score": 66,
-          "rank_score": 82.5,
+          "score": 72,
+          "rank_score": 94.5,
           "structural_score": 33,
-          "semantic_score": 33,
-          "reason": "共同关注「催眠回溯」",
+          "semantic_score": 39,
+          "reason": "共同关注「能量协助者」",
           "matched_by": [
             {
               "type": "series",
@@ -11988,7 +11973,12 @@
             {
               "type": "keyword",
               "score": 16,
-              "label": "催眠回溯"
+              "label": "能量协助者"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "能量协助者"
             },
             {
               "type": "category",
@@ -11998,7 +11988,7 @@
             {
               "type": "related_tag",
               "score": 8,
-              "label": "灵魂转世"
+              "label": "催眠回溯"
             },
             {
               "type": "tag",
@@ -12009,11 +11999,6 @@
               "type": "identity",
               "score": 5,
               "label": "朵洛莉丝·侃南"
-            },
-            {
-              "type": "text",
-              "score": 3,
-              "label": "回旋宇宙"
             }
           ]
         },
@@ -12045,6 +12030,162 @@
             {
               "type": "related_tag",
               "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
+      "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+      "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 109,
+          "rank_score": 161,
+          "structural_score": 38,
+          "semantic_score": 71,
+          "reason": "共同关注「回旋宇宙」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 27,
+              "label": "灵性宇宙观"
+            },
+            {
+              "type": "keyword",
+              "score": 24,
+              "label": "回旋宇宙"
+            },
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "频率"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "觉醒与地球未来：提升振动频率与灵性成长指南",
+          "url": "/all-articles/dolores-cannon-hypnosis/new-earth-ascension/awakening-human-consciousness-vibration-future.html",
+          "source": "auto",
+          "score": 76,
+          "rank_score": 107,
+          "structural_score": 30,
+          "semantic_score": 46,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "tag",
+              "score": 18,
+              "label": "集体意识"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "频率"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "能量协助者是什么？宇宙能量如何提供帮助？朵洛莉丝·侃南与能量协助者的一场对话",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/what-are-energy-assistants-how-cosmic-energy-helps.html",
+          "source": "auto",
+          "score": 72,
+          "rank_score": 94.5,
+          "structural_score": 33,
+          "semantic_score": 39,
+          "reason": "共同关注「能量协助者」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "能量协助者"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "回旋宇宙"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "tag",
+              "score": 6,
               "label": "催眠回溯"
             },
             {
@@ -12117,6 +12258,53 @@
           ]
         },
         {
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+          "source": "auto",
+          "score": 76,
+          "rank_score": 107,
+          "structural_score": 30,
+          "semantic_score": 46,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "tag",
+              "score": 18,
+              "label": "频率"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "集体意识"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
           "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
           "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
@@ -12150,48 +12338,6 @@
               "type": "related_tag",
               "score": 8,
               "label": "灵魂转世"
-            },
-            {
-              "type": "identity",
-              "score": 5,
-              "label": "朵洛莉丝·侃南"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "朵洛莉丝·侃南 / 催眠报告"
-            }
-          ]
-        },
-        {
-          "title": "地狱是心智创造的吗？灵魂能量、负面振动与濒死经验的深层解析",
-          "url": "/all-articles/books/between-death-life/22-is-hell-created-by-mind-negative-energy-afterlife-near-death-experience-explained.html",
-          "source": "auto",
-          "score": 55,
-          "rank_score": 95,
-          "structural_score": 10,
-          "semantic_score": 45,
-          "reason": "共同关注「灵性成长」",
-          "matched_by": [
-            {
-              "type": "keyword",
-              "score": 16,
-              "label": "灵性成长"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "频率"
-            },
-            {
-              "type": "text",
-              "score": 9,
-              "label": "频率"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
             },
             {
               "type": "identity",
@@ -12936,6 +13082,58 @@
       "manual_issues": [],
       "recommendations": [
         {
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+          "source": "auto",
+          "score": 109,
+          "rank_score": 161,
+          "structural_score": 38,
+          "semantic_score": 71,
+          "reason": "共同关注「回旋宇宙」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 27,
+              "label": "灵性宇宙观"
+            },
+            {
+              "type": "keyword",
+              "score": 24,
+              "label": "回旋宇宙"
+            },
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "集体意识"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
           "title": "前世催眠回溯揭秘：潜意识、集体意识与宇宙意识探索指南",
           "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-hypnosis-subconscious-collective-consciousness-astral-projection.html",
           "source": "auto",
@@ -13016,58 +13214,6 @@
               "type": "related_tag",
               "score": 8,
               "label": "催眠回溯"
-            },
-            {
-              "type": "identity",
-              "score": 5,
-              "label": "朵洛莉丝·侃南"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "朵洛莉丝·侃南 / 催眠报告"
-            }
-          ]
-        },
-        {
-          "title": "战争创伤与灵魂转世：越战案例揭示潜意识疗愈与地球进化课题",
-          "url": "/all-articles/dolores-cannon-hypnosis/war-trauma-soul-reincarnation-subconscious-healing-starseed-case-study.html",
-          "source": "auto",
-          "score": 80,
-          "rank_score": 91,
-          "structural_score": 46,
-          "semantic_score": 34,
-          "reason": "共同关注「灵魂转世」",
-          "matched_by": [
-            {
-              "type": "series",
-              "score": 20,
-              "label": "《回旋宇宙系列》"
-            },
-            {
-              "type": "category",
-              "score": 16,
-              "label": "灵魂旅程 / 生死轮回"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "灵魂转世"
-            },
-            {
-              "type": "keyword",
-              "score": 8,
-              "label": "灵魂转世"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "text",
-              "score": 6,
-              "label": "灵魂转世"
             },
             {
               "type": "identity",
