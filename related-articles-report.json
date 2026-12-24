@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 144,
-  "recommendation_count": 432,
+  "article_count": 145,
+  "recommendation_count": 435,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -1369,15 +1369,15 @@
           "title": "耶稣之死的深层意义：三位一体、圣灵本质与灵性视角的重新理解",
           "url": "/all-articles/books/between-death-life/31-jesus-death-meaning-trinity-holy-spirit-divine-energy-spiritual-interpretation.html",
           "source": "auto",
-          "score": 35,
-          "rank_score": 62.5,
+          "score": 34,
+          "rank_score": 60.5,
           "structural_score": 5,
-          "semantic_score": 30,
+          "semantic_score": 29,
           "reason": "共同关注「意识觉醒」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 14,
+              "score": 13,
               "label": "基督意识"
             },
             {
@@ -5829,10 +5829,10 @@
           "title": "灵魂转世的秘密：印记系统、阿卡西记录与基督意识的多层现实解析",
           "url": "/all-articles/books/between-death-life/38-soul-imprints-akashic-records-reincarnation-christ-consciousness-evolution.html",
           "source": "auto",
-          "score": 67,
-          "rank_score": 87.5,
+          "score": 66,
+          "rank_score": 85.5,
           "structural_score": 31,
-          "semantic_score": 36,
+          "semantic_score": 35,
           "reason": "共同关注「基督意识」",
           "matched_by": [
             {
@@ -5842,7 +5842,7 @@
             },
             {
               "type": "tag",
-              "score": 14,
+              "score": 13,
               "label": "基督意识"
             },
             {
@@ -5920,34 +5920,49 @@
           ]
         },
         {
-          "title": "耶稣是大角星人？复活、抹大拉的玛利亚与被改写的基督叙事｜《大角星人文摘》第12集",
-          "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology12-jesus-resurrection-mary-magdalene.html",
+          "title": "灵魂层级真相：元素生命、精灵世界与地球意识层级结构解析",
+          "url": "/all-articles/books/between-death-life/17-soul-hierarchy-elementals-fairies-earth-plane-astral-negative-entities.html",
           "source": "auto",
-          "score": 35,
-          "rank_score": 62.5,
-          "structural_score": 5,
-          "semantic_score": 30,
-          "reason": "共同关注「意识觉醒」",
+          "score": 62,
+          "rank_score": 77.5,
+          "structural_score": 31,
+          "semantic_score": 31,
+          "reason": "共同关注「灵魂层级」",
           "matched_by": [
             {
+              "type": "category",
+              "score": 16,
+              "label": "《生死之间》"
+            },
+            {
               "type": "tag",
-              "score": 14,
-              "label": "基督意识"
+              "score": 12,
+              "label": "神话"
+            },
+            {
+              "type": "identity",
+              "score": 10,
+              "label": "《生死之间》"
             },
             {
               "type": "keyword",
               "score": 8,
-              "label": "意识觉醒"
+              "label": "灵魂层级"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "通灵信息"
+              "label": "催眠回溯"
             },
             {
-              "type": "identity",
+              "type": "parent",
               "score": 5,
-              "label": "耶稣"
+              "label": "好书解读"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "灵魂层级"
             }
           ]
         }
@@ -6932,34 +6947,24 @@
           ]
         },
         {
-          "title": "宇宙因果业力法则解析：灵魂轮回、学习机制与成长的真实结构",
-          "url": "/all-articles/books/between-death-life/35-karma-law-universe-soul-learning-reincarnation-evolution-consciousness.html",
+          "title": "为什么我们总是向外寻找救世主与答案？朵洛莉丝·侃南：公平、基督再临与内在神性",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/who-defines-fairness-christ-consciousness-and-inner-divinity.html",
           "source": "auto",
-          "score": 70,
-          "rank_score": 93.5,
-          "structural_score": 31,
-          "semantic_score": 39,
-          "reason": "共同关注「转世系统」",
+          "score": 42,
+          "rank_score": 69,
+          "structural_score": 10,
+          "semantic_score": 32,
+          "reason": "共同关注「基督意识」",
           "matched_by": [
             {
-              "type": "category",
-              "score": 16,
-              "label": "《生死之间》"
+              "type": "tag",
+              "score": 13,
+              "label": "基督意识"
             },
             {
               "type": "keyword",
-              "score": 16,
-              "label": "转世系统"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "灵魂转世"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "《生死之间》"
+              "score": 8,
+              "label": "基督意识"
             },
             {
               "type": "related_tag",
@@ -6967,14 +6972,19 @@
               "label": "催眠回溯"
             },
             {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
               "type": "parent",
               "score": 5,
-              "label": "好书解读"
+              "label": "朵洛莉丝·侃南 / 催眠报告"
             },
             {
               "type": "text",
               "score": 3,
-              "label": "灵魂转世"
+              "label": "基督意识"
             }
           ]
         }
@@ -8652,10 +8662,10 @@
           "title": "灵魂转世的秘密：印记系统、阿卡西记录与基督意识的多层现实解析",
           "url": "/all-articles/books/between-death-life/38-soul-imprints-akashic-records-reincarnation-christ-consciousness-evolution.html",
           "source": "auto",
-          "score": 35,
-          "rank_score": 62.5,
+          "score": 34,
+          "rank_score": 60.5,
           "structural_score": 5,
-          "semantic_score": 30,
+          "semantic_score": 29,
           "reason": "共同关注「基督意识」",
           "matched_by": [
             {
@@ -8670,7 +8680,7 @@
             },
             {
               "type": "tag",
-              "score": 8,
+              "score": 7,
               "label": "基督意识"
             },
             {
@@ -12036,6 +12046,157 @@
               "type": "identity",
               "score": 5,
               "label": "朵洛莉丝·侃南"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
+      "title": "为什么我们总是向外寻找救世主与答案？朵洛莉丝·侃南：公平、基督再临与内在神性",
+      "url": "/all-articles/dolores-cannon-hypnosis/multiverse/who-defines-fairness-christ-consciousness-and-inner-divinity.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+          "source": "auto",
+          "score": 74,
+          "rank_score": 79,
+          "structural_score": 46,
+          "semantic_score": 28,
+          "reason": "共同关注「回旋宇宙」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "错综复杂的宇宙"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "通灵信息"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "回旋宇宙"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "灵魂转世的秘密：印记系统、阿卡西记录与基督意识的多层现实解析",
+          "url": "/all-articles/books/between-death-life/38-soul-imprints-akashic-records-reincarnation-christ-consciousness-evolution.html",
+          "source": "auto",
+          "score": 42,
+          "rank_score": 69,
+          "structural_score": 10,
+          "semantic_score": 32,
+          "reason": "共同关注「基督意识」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 13,
+              "label": "基督意识"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "基督意识"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "基督意识"
+            }
+          ]
+        },
+        {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 63,
+          "rank_score": 69,
+          "structural_score": 38,
+          "semantic_score": 25,
+          "reason": "共同关注「回旋宇宙」",
+          "matched_by": [
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "哲学视角 / 探索宇宙与意识"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "回旋宇宙"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "tag",
+              "score": 6,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "回旋宇宙"
             }
           ]
         }
