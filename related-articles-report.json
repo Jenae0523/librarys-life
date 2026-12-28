@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 145,
-  "recommendation_count": 435,
+  "article_count": 146,
+  "recommendation_count": 438,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -3661,6 +3661,53 @@
       "manual_issues": [],
       "recommendations": [
         {
+          "title": "雾、水和空气也有意识吗？朵洛莉丝·侃南：生命参与行星形成与人体信标",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/mist-water-air-consciousness-planet-formation-human-beacon.html",
+          "source": "auto",
+          "score": 65,
+          "rank_score": 91,
+          "structural_score": 26,
+          "semantic_score": 39,
+          "reason": "共同关注「灵性演化」",
+          "matched_by": [
+            {
+              "type": "category",
+              "score": 16,
+              "label": "新地球 / 人类扬升"
+            },
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "灵性演化"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "灵性演化"
+            }
+          ]
+        },
+        {
           "title": "守护天使与指导灵的真相：灵魂协助系统、振动识别与灵性成长机制解析",
           "url": "/all-articles/books/between-death-life/28-guardian-angels-spirit-guides-soul-frequency-difference-spiritual-assistance-system.html",
           "source": "auto",
@@ -3694,53 +3741,6 @@
               "type": "related_tag",
               "score": 8,
               "label": "催眠回溯"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "好书解读"
-            }
-          ]
-        },
-        {
-          "title": "灵魂层级全解析：群体灵、动物意识与人类转世进化体系揭秘",
-          "url": "/all-articles/books/between-death-life/19-soul-levels-group-soul-animal-consciousness-human-reincarnation-dual-worlds.html",
-          "source": "auto",
-          "score": 59,
-          "rank_score": 71.5,
-          "structural_score": 31,
-          "semantic_score": 28,
-          "reason": "共同关注「群体灵」",
-          "matched_by": [
-            {
-              "type": "category",
-              "score": 16,
-              "label": "《生死之间》"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "《生死之间》"
-            },
-            {
-              "type": "keyword",
-              "score": 8,
-              "label": "群体灵"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "tag",
-              "score": 6,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "text",
-              "score": 6,
-              "label": "群体灵"
             },
             {
               "type": "parent",
@@ -11645,6 +11645,157 @@
       "needs_manual_review": false
     },
     {
+      "title": "雾、水和空气也有意识吗？朵洛莉丝·侃南：生命参与行星形成与人体信标",
+      "url": "/all-articles/dolores-cannon-hypnosis/multiverse/mist-water-air-consciousness-planet-formation-human-beacon.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
+          "source": "auto",
+          "score": 91,
+          "rank_score": 113,
+          "structural_score": 46,
+          "semantic_score": 45,
+          "reason": "共同关注「灵性演化」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 26,
+              "label": "灵性宇宙观"
+            },
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "错综复杂的宇宙"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "灵性演化"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "灵性演化"
+            }
+          ]
+        },
+        {
+          "title": "自然界的灵与地球振动转变：精灵、群体灵与人类意识进化解析",
+          "url": "/all-articles/books/between-death-life/18-nature-spirits-elementals-earth-vibration-evolution-group-souls-fairies.html",
+          "source": "auto",
+          "score": 65,
+          "rank_score": 91,
+          "structural_score": 26,
+          "semantic_score": 39,
+          "reason": "共同关注「灵性演化」",
+          "matched_by": [
+            {
+              "type": "category",
+              "score": 16,
+              "label": "新地球 / 人类扬升"
+            },
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "灵性演化"
+            },
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "灵性演化"
+            }
+          ]
+        },
+        {
+          "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
+          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
+          "source": "auto",
+          "score": 67,
+          "rank_score": 89,
+          "structural_score": 30,
+          "semantic_score": 37,
+          "reason": "都涉及「灵性宇宙观」主题",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 26,
+              "label": "灵性宇宙观"
+            },
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "灵魂转世"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "频率"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
       "title": "多维宇宙与时间真相：平行人生、UFO与意识本质的终极解释",
       "url": "/all-articles/dolores-cannon-hypnosis/multiverse/multidimensional-universe-time-nonlinear-parallel-lives-consciousness-ufo.html",
       "manual_declared": 0,
@@ -12214,15 +12365,15 @@
           "title": "地球气场是如何形成的？朵洛莉丝·侃南谈灵魂起源、灵魂出窍、双胞胎心灵感应",
           "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/earth-aura-soul-origin-out-of-body-experience-twin-telepathy.html",
           "source": "auto",
-          "score": 109,
-          "rank_score": 161,
+          "score": 108,
+          "rank_score": 159,
           "structural_score": 38,
-          "semantic_score": 71,
+          "semantic_score": 70,
           "reason": "共同关注「回旋宇宙」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 27,
+              "score": 26,
               "label": "灵性宇宙观"
             },
             {
@@ -12259,6 +12410,58 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
+            }
+          ]
+        },
+        {
+          "title": "雾、水和空气也有意识吗？朵洛莉丝·侃南：生命参与行星形成与人体信标",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/mist-water-air-consciousness-planet-formation-human-beacon.html",
+          "source": "auto",
+          "score": 91,
+          "rank_score": 113,
+          "structural_score": 46,
+          "semantic_score": 45,
+          "reason": "共同关注「灵性演化」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 26,
+              "label": "灵性宇宙观"
+            },
+            {
+              "type": "series",
+              "score": 20,
+              "label": "《回旋宇宙系列》"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "错综复杂的宇宙"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "灵性演化"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "催眠回溯"
+            },
+            {
+              "type": "identity",
+              "score": 5,
+              "label": "朵洛莉丝·侃南"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "朵洛莉丝·侃南 / 催眠报告"
+            },
+            {
+              "type": "text",
+              "score": 3,
+              "label": "灵性演化"
             }
           ]
         },
@@ -12308,53 +12511,6 @@
               "label": "朵洛莉丝·侃南 / 催眠报告"
             }
           ]
-        },
-        {
-          "title": "能量协助者是什么？宇宙能量如何提供帮助？朵洛莉丝·侃南与能量协助者的一场对话",
-          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/what-are-energy-assistants-how-cosmic-energy-helps.html",
-          "source": "auto",
-          "score": 72,
-          "rank_score": 94.5,
-          "structural_score": 33,
-          "semantic_score": 39,
-          "reason": "共同关注「能量协助者」",
-          "matched_by": [
-            {
-              "type": "series",
-              "score": 20,
-              "label": "《回旋宇宙系列》"
-            },
-            {
-              "type": "keyword",
-              "score": 16,
-              "label": "能量协助者"
-            },
-            {
-              "type": "text",
-              "score": 9,
-              "label": "回旋宇宙"
-            },
-            {
-              "type": "category",
-              "score": 8,
-              "label": "哲学视角 / 探索宇宙与意识"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "tag",
-              "score": 6,
-              "label": "催眠回溯"
-            },
-            {
-              "type": "identity",
-              "score": 5,
-              "label": "朵洛莉丝·侃南"
-            }
-          ]
         }
       ],
       "needs_manual_review": false
@@ -12379,7 +12535,7 @@
             {
               "type": "tag",
               "score": 24,
-              "label": "频率"
+              "label": "集体意识"
             },
             {
               "type": "series",
@@ -12436,7 +12592,7 @@
             {
               "type": "tag",
               "score": 18,
-              "label": "频率"
+              "label": "集体意识"
             },
             {
               "type": "text",
@@ -12483,7 +12639,7 @@
             {
               "type": "tag",
               "score": 18,
-              "label": "频率"
+              "label": "集体意识"
             },
             {
               "type": "text",
@@ -12612,8 +12768,8 @@
           ]
         },
         {
-          "title": "觉醒与地球未来：提升振动频率与灵性成长指南",
-          "url": "/all-articles/dolores-cannon-hypnosis/new-earth-ascension/awakening-human-consciousness-vibration-future.html",
+          "title": "雾、水和空气也有意识吗？朵洛莉丝·侃南：生命参与行星形成与人体信标",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/mist-water-air-consciousness-planet-formation-human-beacon.html",
           "source": "auto",
           "score": 78,
           "rank_score": 87,
@@ -12953,7 +13109,7 @@
             {
               "type": "tag",
               "score": 24,
-              "label": "频率"
+              "label": "集体意识"
             },
             {
               "type": "series",
@@ -13246,15 +13402,15 @@
           "title": "为什么高维能量不能进入肉身？朵洛莉丝·侃南：高维存有谈宇宙中的分工与灵性演化",
           "url": "/all-articles/dolores-cannon-hypnosis/multiverse/why-higher-dimensional-energy-cannot-enter-the-human-body.html",
           "source": "auto",
-          "score": 109,
-          "rank_score": 161,
+          "score": 108,
+          "rank_score": 159,
           "structural_score": 38,
-          "semantic_score": 71,
+          "semantic_score": 70,
           "reason": "共同关注「回旋宇宙」",
           "matched_by": [
             {
               "type": "tag",
-              "score": 27,
+              "score": 26,
               "label": "灵性宇宙观"
             },
             {
@@ -13493,15 +13649,20 @@
           ]
         },
         {
-          "title": "朵洛莉丝·侃南：如果并不存在“前世”，催眠回溯看到的是什么？前世记忆，也可能是共享记忆",
-          "url": "/all-articles/dolores-cannon-hypnosis/soul-many-mansions/past-life-memory-shared-memory-simultaneous-time.html",
+          "title": "雾、水和空气也有意识吗？朵洛莉丝·侃南：生命参与行星形成与人体信标",
+          "url": "/all-articles/dolores-cannon-hypnosis/multiverse/mist-water-air-consciousness-planet-formation-human-beacon.html",
           "source": "auto",
-          "score": 77,
-          "rank_score": 85,
+          "score": 78,
+          "rank_score": 87,
           "structural_score": 46,
-          "semantic_score": 31,
-          "reason": "共同关注「催眠回溯」",
+          "semantic_score": 32,
+          "reason": "都涉及「前世今生」主题",
           "matched_by": [
+            {
+              "type": "tag",
+              "score": 24,
+              "label": "前世今生"
+            },
             {
               "type": "series",
               "score": 20,
@@ -13510,17 +13671,7 @@
             {
               "type": "category",
               "score": 16,
-              "label": "灵魂旅程 / 生死轮回"
-            },
-            {
-              "type": "tag",
-              "score": 12,
-              "label": "自我认知"
-            },
-            {
-              "type": "keyword",
-              "score": 8,
-              "label": "催眠回溯"
+              "label": "错综复杂的宇宙"
             },
             {
               "type": "related_tag",
@@ -13536,11 +13687,6 @@
               "type": "parent",
               "score": 5,
               "label": "朵洛莉丝·侃南 / 催眠报告"
-            },
-            {
-              "type": "text",
-              "score": 3,
-              "label": "催眠回溯"
             }
           ]
         }
