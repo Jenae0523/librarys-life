@@ -1,7 +1,7 @@
 {
   "rule_version": "mixed-related-articles-v1",
-  "article_count": 146,
-  "recommendation_count": 438,
+  "article_count": 147,
+  "recommendation_count": 441,
   "articles": [
     {
       "title": "遇见大角星人：在通灵信息、直觉体验与逻辑判断之间保持清醒",
@@ -10027,12 +10027,170 @@
       "needs_manual_review": false
     },
     {
+      "title": "当困境看似无法改变，如何让命运走向新的可能？哈索尔：改变命运的三把钥匙",
+      "url": "/all-articles/courses/creation-manifestation/hathors-three-keys-to-changing-destiny.html",
+      "manual_declared": 0,
+      "manual_valid": 0,
+      "manual_issues": [],
+      "recommendations": [
+        {
+          "title": "如何真正提升能量频率，吸引你渴望的现实？观念误区：改变现状=推开你不想要的",
+          "url": "/all-articles/courses/creation-manifestation/how-to-align-your-reality-energy-shift-not-rejection.html",
+          "source": "auto",
+          "score": 61,
+          "rank_score": 90.5,
+          "structural_score": 21,
+          "semantic_score": 40,
+          "reason": "都涉及「吸引力法则」主题",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 20,
+              "label": "吸引力法则"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "创造与显化"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "接纳"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "通灵信息"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "课程 / 创造奇迹生命"
+            }
+          ]
+        },
+        {
+          "title": "自我整合指南：脉轮练习与多维生命的频率提升",
+          "url": "/all-articles/courses/human-body-healing/self-integration-guide-chakra-practice.html",
+          "source": "auto",
+          "score": 50,
+          "rank_score": 80.5,
+          "structural_score": 13,
+          "semantic_score": 37,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "现实创造"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "接纳"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "生命的疗愈 / 自我赋权"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "通灵信息"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "课程 / 创造奇迹生命"
+            }
+          ]
+        },
+        {
+          "title": "如果苦难来自前世业力，我们还应该帮助他人吗？｜埃德加·凯西谈业力与慈悲",
+          "url": "/all-articles/books/many-mansions/karma-not-fate-edgar-cayce-compassion-free-will-destiny.html",
+          "source": "auto",
+          "score": 39,
+          "rank_score": 78,
+          "structural_score": 0,
+          "semantic_score": 39,
+          "reason": "共同关注「自由意志」",
+          "matched_by": [
+            {
+              "type": "keyword",
+              "score": 16,
+              "label": "自由意志"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "自由意志"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "业力法则"
+            },
+            {
+              "type": "tag",
+              "score": 6,
+              "label": "自由意志"
+            }
+          ]
+        }
+      ],
+      "needs_manual_review": false
+    },
+    {
       "title": "如何真正提升能量频率，吸引你渴望的现实？观念误区：改变现状=推开你不想要的",
       "url": "/all-articles/courses/creation-manifestation/how-to-align-your-reality-energy-shift-not-rejection.html",
       "manual_declared": 0,
       "manual_valid": 0,
       "manual_issues": [],
       "recommendations": [
+        {
+          "title": "当困境看似无法改变，如何让命运走向新的可能？哈索尔：改变命运的三把钥匙",
+          "url": "/all-articles/courses/creation-manifestation/hathors-three-keys-to-changing-destiny.html",
+          "source": "auto",
+          "score": 61,
+          "rank_score": 90.5,
+          "structural_score": 21,
+          "semantic_score": 40,
+          "reason": "都涉及「吸引力法则」主题",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 20,
+              "label": "吸引力法则"
+            },
+            {
+              "type": "category",
+              "score": 16,
+              "label": "创造与显化"
+            },
+            {
+              "type": "text",
+              "score": 12,
+              "label": "频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "汤姆肯永"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "课程 / 创造奇迹生命"
+            }
+          ]
+        },
         {
           "title": "改变现实的关键：放下时间的执念，重塑你的意识维度，突破三维思维限制",
           "url": "/all-articles/books/great-human-potential/3d-reality-time-illusion-multidimensional-awareness-higher-self.html",
@@ -10072,48 +10230,6 @@
               "type": "text",
               "score": 3,
               "label": "频率"
-            }
-          ]
-        },
-        {
-          "title": "治愈身体：我应该遵循什么样的饮食？食物的频率与吸引力法则",
-          "url": "/all-articles/courses/human-body-healing/healing-diet-energy-frequency-emotional-balance.html",
-          "source": "auto",
-          "score": 57,
-          "rank_score": 79.5,
-          "structural_score": 23,
-          "semantic_score": 34,
-          "reason": "都涉及「吸引力法则」主题",
-          "matched_by": [
-            {
-              "type": "tag",
-              "score": 20,
-              "label": "吸引力法则"
-            },
-            {
-              "type": "identity",
-              "score": 10,
-              "label": "《伟大的人类潜能在自己的光中行走》"
-            },
-            {
-              "type": "category",
-              "score": 8,
-              "label": "生命的疗愈 / 自我赋权"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "身体疗愈"
-            },
-            {
-              "type": "text",
-              "score": 6,
-              "label": "频率"
-            },
-            {
-              "type": "parent",
-              "score": 5,
-              "label": "课程 / 创造奇迹生命"
             }
           ]
         },
@@ -10602,34 +10718,34 @@
           ]
         },
         {
-          "title": "光之灵：疗愈能量在说话 │ 如何使用疗愈能量，治愈身体？ │ 朵洛莉丝·侃南催眠报告",
-          "url": "/all-articles/dolores-cannon-hypnosis/new-earth-ascension/light-beings-healing-energy-how-to-use-healing-energy-dolores-cannon-hypnosis-report.html",
+          "title": "当困境看似无法改变，如何让命运走向新的可能？哈索尔：改变命运的三把钥匙",
+          "url": "/all-articles/courses/creation-manifestation/hathors-three-keys-to-changing-destiny.html",
           "source": "auto",
-          "score": 47,
-          "rank_score": 62.5,
-          "structural_score": 21,
-          "semantic_score": 26,
-          "reason": "都涉及「身体疗愈」主题",
+          "score": 44,
+          "rank_score": 68.5,
+          "structural_score": 13,
+          "semantic_score": 31,
+          "reason": "都涉及「吸引力法则」主题",
           "matched_by": [
             {
-              "type": "category",
-              "score": 16,
-              "label": "身体 / 能量场 / 疗愈实践"
+              "type": "tag",
+              "score": 14,
+              "label": "吸引力法则"
             },
             {
-              "type": "tag",
-              "score": 12,
-              "label": "身体疗愈"
+              "type": "text",
+              "score": 9,
+              "label": "频率"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "生命的疗愈 / 自我赋权"
             },
             {
               "type": "related_tag",
               "score": 8,
-              "label": "能量场"
-            },
-            {
-              "type": "text",
-              "score": 6,
-              "label": "频率"
+              "label": "汤姆肯永"
             },
             {
               "type": "parent",
@@ -10943,6 +11059,48 @@
           ]
         },
         {
+          "title": "当困境看似无法改变，如何让命运走向新的可能？哈索尔：改变命运的三把钥匙",
+          "url": "/all-articles/courses/creation-manifestation/hathors-three-keys-to-changing-destiny.html",
+          "source": "auto",
+          "score": 50,
+          "rank_score": 80.5,
+          "structural_score": 13,
+          "semantic_score": 37,
+          "reason": "共同关注「振动频率」",
+          "matched_by": [
+            {
+              "type": "tag",
+              "score": 12,
+              "label": "现实创造"
+            },
+            {
+              "type": "text",
+              "score": 9,
+              "label": "接纳"
+            },
+            {
+              "type": "category",
+              "score": 8,
+              "label": "生命的疗愈 / 自我赋权"
+            },
+            {
+              "type": "keyword",
+              "score": 8,
+              "label": "振动频率"
+            },
+            {
+              "type": "related_tag",
+              "score": 8,
+              "label": "汤姆肯永"
+            },
+            {
+              "type": "parent",
+              "score": 5,
+              "label": "课程 / 创造奇迹生命"
+            }
+          ]
+        },
+        {
           "title": "汤姆·肯永是谁？声音疗愈、意识研究与冥想音频资料指南｜《大角星人文摘》第19集",
           "url": "/all-articles/alien-archives/arcturian/the-arcturian-anthology19-tom-kenyon-sound-healing-meditation-audio.html",
           "source": "auto",
@@ -10976,38 +11134,6 @@
               "type": "parent",
               "score": 5,
               "label": "课程 / 创造奇迹生命"
-            }
-          ]
-        },
-        {
-          "title": "走出恐惧的迷雾：人类集体意识的海洋 │ 走出内在恐惧的4个阶段",
-          "url": "/all-articles/healing-empowerment/dark-night-of-the-soul/starseed-fear-energy-how-to-break-free-and-awaken.html",
-          "source": "auto",
-          "score": 43,
-          "rank_score": 74,
-          "structural_score": 8,
-          "semantic_score": 35,
-          "reason": "都涉及「情绪疗愈」主题",
-          "matched_by": [
-            {
-              "type": "tag",
-              "score": 24,
-              "label": "情绪疗愈"
-            },
-            {
-              "type": "category",
-              "score": 8,
-              "label": "生命的疗愈 / 自我赋权"
-            },
-            {
-              "type": "related_tag",
-              "score": 8,
-              "label": "自我认知"
-            },
-            {
-              "type": "text",
-              "score": 3,
-              "label": "集体意识"
             }
           ]
         }
